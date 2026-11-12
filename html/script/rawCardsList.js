@@ -1,4 +1,4 @@
-var maxCid = 2932;
+var maxCid = 2937;
 var charaData = [
 	{	"id": 1,	"name": "主人公",	"rare": 5,	"classID": 9900,	"sortGroupID": 25,	"placeType": 1,	"kind": 0,	"assign": 1,	"genus": 0,	"year": 2013,	"isEvent": 1,	"isToken": 0,	"img": "001_00"	},
 	{	"id": 2,	"name": "一般兵A【弓】",	"rare": 0,	"classID": 10001,	"sortGroupID": 30,	"placeType": 2,	"kind": 0,	"assign": 1,	"genus": 0,	"year": 2013,	"isEvent": 1,	"isToken": 0,	"img": "002_00"	},
@@ -2576,7 +2576,7 @@ var charaData = [
 	{	"id": 2866,	"name": "刈リ取ル者タチ",	"rare": 5,	"classID": 305000,	"sortGroupID": 20,	"placeType": 1,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	},
 	{	"id": 2867,	"name": "ちびリカルド",	"rare": 3,	"classID": 21600,	"sortGroupID": 20,	"placeType": 1,	"kind": 0,	"assign": 0,	"genus": 108,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2867_00"	},
 	{	"id": 2868,	"name": "創滅を舞う者ケルドラ",	"rare": 11,	"classID": 305200,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 11,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2868_00",	"imgaw": "2868_01"	},
-	{	"id": 2869,	"name": "創滅を舞う者ケルドラ",	"rare": 10,	"classID": 305200,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 11,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	},
+	{	"id": 2869,	"name": "創滅を舞う者ケルドラ",	"rare": 10,	"classID": 305200,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 11,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2869_00",	"imgaw": "2869_01"	},
 	{	"id": 2870,	"name": "遺宝狩りカーヴィヤ",	"rare": 5,	"classID": 304200,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2870_00",	"imgaw": "2870_01"	},
 	{	"id": 2871,	"name": "狂風大祭ズィズィー",	"rare": 5,	"classID": 162100,	"sortGroupID": 30,	"placeType": 2,	"kind": 1,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2871_00",	"imgaw": "2871_01"	},
 	{	"id": 2872,	"name": "チェインソンガール",	"rare": 5,	"classID": 305300,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2872_00",	"imgaw": "2872_01"	},
@@ -2634,5 +2634,10 @@ var charaData = [
 	{	"id": 2929,	"name": "世界樹の梢",	"rare": 3,	"classID": 309200,	"sortGroupID": 30,	"placeType": 1,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	},
 	{	"id": 2930,	"name": "アークデーモン",	"rare": 3,	"classID": 309300,	"sortGroupID": 20,	"placeType": 1,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	},
 	{	"id": 2931,	"name": "天眼の旅商人ヴァニカ",	"rare": 4,	"classID": 12800,	"sortGroupID": 30,	"placeType": 2,	"kind": 1,	"assign": 11,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2931_00",	"imgaw": "2931_01"	},
-	{	"id": 2932,	"name": "殺戮の名将セバスティア大佐",	"rare": 5,	"classID": 309400,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2932_00",	"imgaw": "2932_01"	}
+	{	"id": 2932,	"name": "殺戮の名将セバスティア大佐",	"rare": 5,	"classID": 309400,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2932_00",	"imgaw": "2932_01"	},
+	{	"id": 2933,	"name": "ちびベラート",	"rare": 3,	"classID": 50900,	"sortGroupID": 20,	"placeType": 1,	"kind": 0,	"assign": 2,	"genus": 108,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2933_00",	"imgaw": "2933_01"	},
+	{	"id": 2934,	"name": "竜冠の王女アンウェン",	"rare": 5,	"classID": 710,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 13,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2934_00",	"imgaw": "2934_01"	},
+	{	"id": 2935,	"name": "竜姫の侍女サフレア",	"rare": 5,	"classID": 309500,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 13,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2935_00",	"imgaw": "2935_01"	},
+	{	"id": 2936,	"name": "ドラグサファイア",	"rare": 5,	"classID": 309600,	"sortGroupID": 20,	"placeType": 1,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	},
+	{	"id": 2937,	"name": "ドラグナイトブルー",	"rare": 5,	"classID": 309630,	"sortGroupID": 20,	"placeType": 1,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	}
 ]
