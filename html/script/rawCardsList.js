@@ -1,4 +1,4 @@
-var maxCid = 2937;
+var maxCid = 2952;
 var charaData = [
 	{	"id": 1,	"name": "主人公",	"rare": 5,	"classID": 9900,	"sortGroupID": 25,	"placeType": 1,	"kind": 0,	"assign": 1,	"genus": 0,	"year": 2013,	"isEvent": 1,	"isToken": 0,	"img": "001_00"	},
 	{	"id": 2,	"name": "一般兵A【弓】",	"rare": 0,	"classID": 10001,	"sortGroupID": 30,	"placeType": 2,	"kind": 0,	"assign": 1,	"genus": 0,	"year": 2013,	"isEvent": 1,	"isToken": 0,	"img": "002_00"	},
@@ -1804,7 +1804,7 @@ var charaData = [
 	{	"id": 1982,	"name": "綺譚の半神ペルセナス",	"rare": 5,	"classID": 139500,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 0,	"genus": 0,	"year": 2023,	"isEvent": 1,	"isToken": 0,	"img": "1982_00",	"imgaw": "1982_01"	},
 	{	"id": 1983,	"name": "ペルセナストークン",	"rare": 5,	"classID": 135700,	"sortGroupID": 20,	"placeType": 1,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2023,	"isEvent": 1,	"isToken": 1,	"img": "1983_00"	},
 	{	"id": 1984,	"name": "祝福聖霊ハッピー【10周年】",	"rare": 5,	"classID": 13,	"sortGroupID": 10,	"placeType": 0,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2023,	"isEvent": 1,	"isToken": 0,	"img": "1984_00"	},
-	{	"id": 1985,	"name": "王子【宣誓】",	"rare": 5,	"classID": 140100,	"sortGroupID": 25,	"placeType": 1,	"kind": 0,	"assign": 1,	"genus": 0,	"year": 2023,	"isEvent": 1,	"isToken": 0,	"img": "1985_00"	},
+	{	"id": 1985,	"name": "王子【宣誓】",	"rare": 5,	"classID": 140100,	"sortGroupID": 25,	"placeType": 1,	"kind": 0,	"assign": 1,	"genus": 0,	"year": 2023,	"isEvent": 1,	"isToken": 0,	"img": "2950_00"	},
 	{	"id": 1986,	"name": "時の亜神クロノシア",	"rare": 5,	"classID": 156900,	"sortGroupID": 30,	"placeType": 2,	"kind": 1,	"assign": 0,	"genus": 0,	"year": 2023,	"isEvent": 0,	"isToken": 0,	"img": "1986_00",	"imgaw": "1986_01"	},
 	{	"id": 1987,	"name": "クロノシアトークン",	"rare": 5,	"classID": 157000,	"sortGroupID": 20,	"placeType": 3,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2023,	"isEvent": 1,	"isToken": 1,	"img": "1987_00"	},
 	{	"id": 1988,	"name": "謀略の亜神イコル",	"rare": 5,	"classID": 140200,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 0,	"genus": 0,	"year": 2023,	"isEvent": 0,	"isToken": 0,	"img": "1988_00",	"imgaw": "1988_01"	},
@@ -2403,7 +2403,7 @@ var charaData = [
 	{	"id": 2660,	"name": "迎春奇術リズリー",	"rare": 5,	"classID": 13600,	"sortGroupID": 30,	"placeType": 2,	"kind": 1,	"assign": 1,	"genus": 101,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2660_00",	"imgaw": "2660_01"	},
 	{	"id": 2661,	"name": "除夜の冥神ヘカティエ",	"rare": 5,	"classID": 19300,	"sortGroupID": 30,	"placeType": 2,	"kind": 1,	"assign": 2,	"genus": 101,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2661_00",	"imgaw": "2661_01"	},
 	{	"id": 2662,	"name": "メカゴブリンクイーンの飛行傀儡",	"rare": 3,	"classID": 165800,	"sortGroupID": 40,	"placeType": 3,	"kind": 100,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2662_00"	},
-	{	"id": 2663,	"name": "王子【神馬】",	"rare": 5,	"classID": 300000,	"sortGroupID": 25,	"placeType": 1,	"kind": 0,	"assign": 1,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2663_00"	},
+	{	"id": 2663,	"name": "王子【神馬】",	"rare": 5,	"classID": 300000,	"sortGroupID": 25,	"placeType": 1,	"kind": 0,	"assign": 1,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2947_00"	},
 	{	"id": 2664,	"name": "ちびデステリカ",	"rare": 3,	"classID": 175500,	"sortGroupID": 30,	"placeType": 2,	"kind": 1,	"assign": 0,	"genus": 108,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2664_00"	},
 	{	"id": 2665,	"name": "ちびウルスラ",	"rare": 3,	"classID": 21000,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 2,	"genus": 108,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2665_00"	},
 	{	"id": 2666,	"name": "除夜の冥神ヘカティエ射程指定トークン",	"rare": 5,	"classID": 165900,	"sortGroupID": 30,	"placeType": 4,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "2666_00"	},
@@ -2447,7 +2447,7 @@ var charaData = [
 	{	"id": 2708,	"name": "ドラゴンゴーレム",	"rare": 5,	"classID": 300640,	"sortGroupID": 30,	"placeType": 1,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	},
 	{	"id": 2709,	"name": "泥岩人形",	"rare": 5,	"classID": 300700,	"sortGroupID": 30,	"placeType": 1,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	},
 	{	"id": 2710,	"name": "泥岩竜",	"rare": 5,	"classID": 300740,	"sortGroupID": 30,	"placeType": 1,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	},
-	{	"id": 2713,	"name": "時を手繰る者マイズ",	"rare": 10,	"classID": 166100,	"sortGroupID": 30,	"placeType": 2,	"kind": 1,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	},
+	{	"id": 2713,	"name": "時を手繰る者マイズ",	"rare": 10,	"classID": 166100,	"sortGroupID": 30,	"placeType": 2,	"kind": 1,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2713_00",	"imgaw": "2713_01"	},
 	{	"id": 2714,	"name": "ちび迅天君",	"rare": 3,	"classID": 250100,	"sortGroupID": 20,	"placeType": 1,	"kind": 0,	"assign": 9,	"genus": 108,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2714_00"	},
 	{	"id": 2715,	"name": "ちび迅天君移動用トークン",	"rare": 3,	"classID": 166400,	"sortGroupID": 20,	"placeType": 1,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "2715_00"	},
 	{	"id": 2716,	"name": "恋愛工作員シネイド",	"rare": 5,	"classID": 400,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 1,	"genus": 102,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2716_00",	"imgaw": "2716_01"	},
@@ -2556,7 +2556,7 @@ var charaData = [
 	{	"id": 2842,	"name": "浜辺の神託イムラウ",	"rare": 10,	"classID": 151000,	"sortGroupID": 30,	"placeType": 2,	"kind": 1,	"assign": 0,	"genus": 105,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2842_00",	"imgaw": "2842_01"	},
 	{	"id": 2843,	"name": "海竜機兵ダグマール",	"rare": 5,	"classID": 150700,	"sortGroupID": 30,	"placeType": 2,	"kind": 1,	"assign": 2,	"genus": 105,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2843_00",	"imgaw": "2843_01"	},
 	{	"id": 2844,	"name": "常夏の聖霊女王グラディス",	"rare": 5,	"classID": 68,	"sortGroupID": 10,	"placeType": 0,	"kind": 2,	"assign": 0,	"genus": 105,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2844_00"	},
-	{	"id": 2846,	"name": "上善如水 太上老君（分身）",	"rare": 5,	"classID": 304630,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 9,	"genus": 105,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	},
+	{	"id": 2846,	"name": "上善如水 太上老君（分身）",	"rare": 5,	"classID": 304630,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 9,	"genus": 105,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "2846_00"	},
 	{	"id": 2849,	"name": "ちびストレイ",	"rare": 3,	"classID": 30000,	"sortGroupID": 30,	"placeType": 2,	"kind": 0,	"assign": 0,	"genus": 108,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2849_00"	},
 	{	"id": 2850,	"name": "大華の夏休み徐華",	"rare": 10,	"classID": 138700,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 9,	"genus": 105,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2850_00",	"imgaw": "2850_01"	},
 	{	"id": 2851,	"name": "ケツァルコアトル人形",	"rare": 5,	"classID": 8,	"sortGroupID": 10,	"placeType": 0,	"kind": 3,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2851_00"	},
@@ -2639,5 +2639,14 @@ var charaData = [
 	{	"id": 2934,	"name": "竜冠の王女アンウェン",	"rare": 5,	"classID": 710,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 13,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2934_00",	"imgaw": "2934_01"	},
 	{	"id": 2935,	"name": "竜姫の侍女サフレア",	"rare": 5,	"classID": 309500,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 13,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2935_00",	"imgaw": "2935_01"	},
 	{	"id": 2936,	"name": "ドラグサファイア",	"rare": 5,	"classID": 309600,	"sortGroupID": 20,	"placeType": 1,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	},
-	{	"id": 2937,	"name": "ドラグナイトブルー",	"rare": 5,	"classID": 309630,	"sortGroupID": 20,	"placeType": 1,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	}
+	{	"id": 2937,	"name": "ドラグナイトブルー",	"rare": 5,	"classID": 309630,	"sortGroupID": 20,	"placeType": 1,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	},
+	{	"id": 2938,	"name": "竜太守アングハラド",	"rare": 5,	"classID": 165000,	"sortGroupID": 40,	"placeType": 3,	"kind": 1,	"assign": 13,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2938_00",	"imgaw": "2938_01"	},
+	{	"id": 2939,	"name": "双天を統べし者ムサシ",	"rare": 11,	"classID": 309800,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 8,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2939_00",	"imgaw": "2939_01"	},
+	{	"id": 2940,	"name": "王剣姫シビラ",	"rare": 11,	"classID": 309700,	"sortGroupID": 40,	"placeType": 4,	"kind": 1,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2940_00",	"imgaw": "2940_01"	},
+	{	"id": 2941,	"name": "極悪魔召喚士ラピス",	"rare": 11,	"classID": 169000,	"sortGroupID": 40,	"placeType": 4,	"kind": 1,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2941_00",	"imgaw": "2941_01"	},
+	{	"id": 2942,	"name": "グングニルオーバーロード王子",	"rare": 5,	"classID": 307000,	"sortGroupID": 25,	"placeType": 1,	"kind": 0,	"assign": 1,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2942_00"	},
+	{	"id": 2943,	"name": "王剣姫シビラ_移動用トークン",	"rare": 5,	"classID": 17000,	"sortGroupID": 20,	"placeType": 3,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	},
+	{	"id": 2944,	"name": "竜将軍トラハイア",	"rare": 5,	"classID": 301400,	"sortGroupID": 20,	"placeType": 1,	"kind": 0,	"assign": 13,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2944_00",	"imgaw": "2944_01"	},
+	{	"id": 2951,	"name": "デモンゲイザー",	"rare": 11,	"classID": 309900,	"sortGroupID": 20,	"placeType": 3,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "2951_00"	},
+	{	"id": 2952,	"name": "双天を統べし者ムサシ【白】",	"rare": 10,	"classID": 800,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 8,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	}
 ]
