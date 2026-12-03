@@ -1,4 +1,4 @@
-var maxCid = 2957;
+var maxCid = 2965;
 var charaData = [
 	{	"id": 1,	"name": "主人公",	"rare": 5,	"classID": 9900,	"sortGroupID": 25,	"placeType": 1,	"kind": 0,	"assign": 1,	"genus": 0,	"year": 2013,	"isEvent": 1,	"isToken": 0,	"img": "001_00"	},
 	{	"id": 2,	"name": "一般兵A【弓】",	"rare": 0,	"classID": 10001,	"sortGroupID": 30,	"placeType": 2,	"kind": 0,	"assign": 1,	"genus": 0,	"year": 2013,	"isEvent": 1,	"isToken": 0,	"img": "002_00"	},
@@ -2653,5 +2653,13 @@ var charaData = [
 	{	"id": 2954,	"name": "ちびクレール",	"rare": 3,	"classID": 38000,	"sortGroupID": 40,	"placeType": 3,	"kind": 1,	"assign": 0,	"genus": 108,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2954_00"	},
 	{	"id": 2955,	"name": "ちびレオラ",	"rare": 3,	"classID": 21500,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 2,	"genus": 108,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2955_00"	},
 	{	"id": 2956,	"name": "NPC天眼の貴族ラージヴィール(トークン持ち)",	"rare": 5,	"classID": 45200,	"sortGroupID": 20,	"placeType": 1,	"kind": 0,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "c80ae4db8b6b09123493ceea8b63ccc2"	},
-	{	"id": 2957,	"name": "天眼の種族の従者",	"rare": 5,	"classID": 45300,	"sortGroupID": 20,	"placeType": 1,	"kind": 0,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "2957_00"	}
+	{	"id": 2957,	"name": "天眼の種族の従者",	"rare": 5,	"classID": 45300,	"sortGroupID": 20,	"placeType": 1,	"kind": 0,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "2957_00"	},
+	{	"id": 2958,	"name": "聖なる冬の領主ロヴィサ",	"rare": 5,	"classID": 15400,	"sortGroupID": 30,	"placeType": 2,	"kind": 1,	"assign": 0,	"genus": 107,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2958_00",	"imgaw": "2958_01"	},
+	{	"id": 2959,	"name": "ちびオオワタツミの化身",	"rare": 3,	"classID": 107600,	"sortGroupID": 20,	"placeType": 1,	"kind": 0,	"assign": 8,	"genus": 108,	"year": 2026,	"isEvent": 1,	"isToken": 0,	"img": "2959_00"	},
+	{	"id": 2960,	"name": "世界樹ユグドラシル",	"rare": 5,	"classID": 169100,	"sortGroupID": 30,	"placeType": 3,	"kind": 1,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2960_00",	"imgaw": "2960_01"	},
+	{	"id": 2961,	"name": "ナベリウス娘テルル",	"rare": 5,	"classID": 169300,	"sortGroupID": 30,	"placeType": 3,	"kind": 1,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2961_00",	"imgaw": "2961_01"	},
+	{	"id": 2962,	"name": "シゼル＝メ",	"rare": 5,	"classID": 310200,	"sortGroupID": 20,	"placeType": 1,	"kind": 1,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2962_00",	"imgaw": "2962_01"	},
+	{	"id": 2963,	"name": "竜砲の鐘が鳴るイーファ",	"rare": 5,	"classID": 150700,	"sortGroupID": 30,	"placeType": 2,	"kind": 1,	"assign": 0,	"genus": 107,	"year": 2026,	"isEvent": 0,	"isToken": 0,	"img": "2963_00",	"imgaw": "2963_01"	},
+	{	"id": 2964,	"name": "ミニドラシル",	"rare": 5,	"classID": 169200,	"sortGroupID": 30,	"placeType": 3,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2026,	"isEvent": 1,	"isToken": 1,	"img": "2964_00"	},
+	{	"id": 2965,	"name": "ナベリウス娘テルルトークン",	"rare": 5,	"classID": 17000,	"sortGroupID": 20,	"placeType": 3,	"kind": 2,	"assign": 0,	"genus": 0,	"year": 2022,	"isEvent": 1,	"isToken": 1,	"img": "2965_00"	}
 ]
